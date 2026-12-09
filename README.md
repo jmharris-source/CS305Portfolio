@@ -1,3 +1,7 @@
+CS 305 Software Security Portfolio
+Jasmine Harris | Southern New Hampshire University
+Portfolio artifact
+[Artemis Financial Practices for Secure Software Report](./CS305_Project_Two_Practices_for_Secure_Software_Report.docx)
 Client and software requirements
 Artemis Financial was the financial services client in this course project. The company needed to protect data sent through its web application and verify that transferred files had not changed. I refactored the Spring Boot application to serve requests over HTTPS and added SHA-256 checksum verification against a trusted reference.
 Vulnerability assessment and the value of secure coding
