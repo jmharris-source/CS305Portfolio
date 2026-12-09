@@ -1,5 +1,6 @@
 CS 305 Software Security Portfolio
-Jasmine Harris | Southern New Hampshire University
+Jasmine Harris 
+Southern New Hampshire University
 Portfolio artifact
 [Artemis Financial Practices for Secure Software Report](./CS305_Project_Two_Practices_for_Secure_Software_Report.docx)
 Client and software requirements
